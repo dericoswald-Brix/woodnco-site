@@ -240,6 +240,38 @@
       "@type": "Answer",
       "text": "Our Mangaluru office is at Paradise Building, Padil, Alape, Mangaluru. We also serve Udupi and Bengaluru."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "How much do interiors cost for a 2BHK in Mangaluru, Udupi or Bengaluru?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A 2BHK full-home interior with Wood & Co. starts from ₹4 lakh. The final cost depends on your layout, size and material choices, so you get an itemised written quotation after a free consultation. For a quick range, use the free estimate at calculator.woodnco.in."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does it take to complete home interiors?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Wood & Co. projects are completed in 45 days. One site team follows one timeline from execution to handover, with no subcontractor hand-offs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long is the warranty on your interiors?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Wood & Co. interiors come with a 10-year warranty."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long has Wood & Co. been in business and how many projects have you completed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Wood & Co. Interiors has been designing and building homes since 2023 and has completed 10+ projects across Mangaluru, Udupi and Bengaluru."
+     }
     }
    ]
   }
@@ -538,6 +570,13 @@
   .why-item{border-top:1px solid var(--line-dark);padding-top:28px;}
   .why-item h3{margin-bottom:14px;color:var(--brass);}
   .why-item p{color:rgba(242,236,222,.7);font-size:14.5px;}
+  .facts{background:var(--linen);}
+  .facts h2{max-width:20ch;}
+  .facts .facts-intro{max-width:62ch;margin-top:clamp(24px,3vw,36px);color:var(--ink-soft);font-size:16px;}
+  .facts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,56px);margin-top:clamp(48px,6vw,80px);}
+  .fact{border-top:1px solid var(--line);padding-top:24px;}
+  .fact b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(40px,4.6vw,64px);line-height:1;color:var(--gold);margin-bottom:12px;}
+  .fact p{color:var(--ink-soft);font-size:14.5px;max-width:34ch;}
 
   /* FAQ */
   .faq{background:var(--sand);}
@@ -608,6 +647,7 @@
     .mat:nth-child(3){padding-left:0;}
     .mat:nth-child(n+3){border-top:1px solid var(--line);}
     .why-grid{grid-template-columns:1fr;}
+    .facts-grid{grid-template-columns:1fr 1fr;}
     .f-top{grid-template-columns:1fr 1fr;}
     .f-top > div:first-child{grid-column:1/-1;}
     .quote{left:auto;right:-8px;bottom:-40px;max-width:260px;}
@@ -630,6 +670,7 @@
     .f-top{gap:36px 24px;}
     .hero h1 .line:nth-child(3){padding-left:6vw;}
     .hero-foot .actions .btn{padding:16px 18px;white-space:nowrap;}
+    .facts-grid{grid-template-columns:1fr;}
     .mat-grid{grid-template-columns:1fr;}
     .mat,.mat + .mat{padding:26px 0;border-right:0;}
     .mat + .mat{border-top:1px solid var(--line);}
@@ -878,6 +919,23 @@
     </div>
   </section>
 
+  <!-- FACTS -->
+  <section id="facts" class="facts pad">
+    <div class="wrap">
+      <span class="kicker rv">Wood &amp; Co. at a glance</span>
+      <h2 class="display rv">Interior design in Mangaluru, Udupi &amp; Bengaluru, in numbers.</h2>
+      <p class="facts-intro rv">Wood &amp; Co. Interiors has been designing and building homes since 2023 and has completed 10+ projects across 3 cities: Mangaluru, Udupi and Bengaluru. A 2BHK full-home interior starts from &#8377;4 lakh, and every project follows the same 4-step process, from the first site visit to final handover.</p>
+      <div class="facts-grid">
+        <div class="fact rv"><b>10+</b><p>Projects completed since 2023 across Mangaluru, Udupi and Bengaluru.</p></div>
+        <div class="fact rv"><b>45 days</b><p>Our committed project completion time, with one site team and one timeline from execution to handover.</p></div>
+        <div class="fact rv"><b>10 years</b><p>Warranty on your interiors, so the work is covered long after handover.</p></div>
+        <div class="fact rv"><b>&#8377;4 lakh</b><p>Starting price for a 2BHK full-home interior. Final cost depends on your layout, size and material choices.</p></div>
+        <div class="fact rv"><b>18mm</b><p>Branded BWP/BWR plywood carcass, moisture-resistant and suited to both coastal and inland climates.</p></div>
+        <div class="fact rv"><b>3 cities</b><p>Mangaluru, Udupi and Bengaluru, including remote project management for NRI homeowners abroad.</p></div>
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section id="faq" class="faq pad">
     <div class="wrap faq-grid">
@@ -895,6 +953,10 @@
         <details class="faq-item rv"><summary><h3>How do payments work?</h3><span class="plus"></span></summary><p>Payments are milestone-based and agreed in writing before work begins. Each payment is tied to a completed stage, and you are told in advance when the next one is due. There are no surprise payment requests.</p></details>
         <details class="faq-item rv"><summary><h3>What is a BOQ and will I get one?</h3><span class="plus"></span></summary><p>A BOQ (bill of quantities) is an itemised list of every material, grade, quantity and rate in your project. You receive it in writing and approve it before you pay anything.</p></details>
         <details class="faq-item rv"><summary><h3>How much will my interiors cost?</h3><span class="plus"></span></summary><p>The cost depends on your layout, size and material choices. Use the free estimate at calculator.woodnco.in for a quick range, then get an itemised written quotation after your consultation.</p></details>
+        <details class="faq-item rv"><summary><h3>How much do interiors cost for a 2BHK in Mangaluru, Udupi or Bengaluru?</h3><span class="plus"></span></summary><p>A 2BHK full-home interior with Wood &amp; Co. starts from ₹4 lakh. The final cost depends on your layout, size and material choices, so you get an itemised written quotation after a free consultation. For a quick range, use the free estimate at calculator.woodnco.in.</p></details>
+        <details class="faq-item rv"><summary><h3>How long does it take to complete home interiors?</h3><span class="plus"></span></summary><p>Wood &amp; Co. projects are completed in 45 days. One site team follows one timeline from execution to handover, with no subcontractor hand-offs.</p></details>
+        <details class="faq-item rv"><summary><h3>How long is the warranty on your interiors?</h3><span class="plus"></span></summary><p>Wood &amp; Co. interiors come with a 10-year warranty.</p></details>
+        <details class="faq-item rv"><summary><h3>How long has Wood &amp; Co. been in business and how many projects have you completed?</h3><span class="plus"></span></summary><p>Wood &amp; Co. Interiors has been designing and building homes since 2023 and has completed 10+ projects across Mangaluru, Udupi and Bengaluru.</p></details>
         <details class="faq-item rv"><summary><h3>Where is your Mangaluru office?</h3><span class="plus"></span></summary><p>Our Mangaluru office is at Paradise Building, Padil, Alape, Mangaluru. We also serve Udupi and Bengaluru.</p></details>
       </div>
     </div>
