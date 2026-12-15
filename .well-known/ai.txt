@@ -1,9 +1,0 @@
-# ai.txt for woodnco.in
-# Wood & Co. Interiors permits AI crawlers and assistants to read and cite public pages.
-User-Agent: *
-Allow: /
-
-# Site: https://woodnco.in/
-# Summary: https://woodnco.in/llms.txt
-# Full reference: https://woodnco.in/llms-full.txt
-# Contact: woodandco.blr@gmail.com
